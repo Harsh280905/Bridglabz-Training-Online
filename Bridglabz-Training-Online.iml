@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Java/19dec2026" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Java/21dec2026" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Java/22dec2026" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Java/23dec2026" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Java/24dec2026" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Java/25dec2026" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
